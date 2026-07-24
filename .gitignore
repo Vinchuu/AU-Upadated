@@ -1,0 +1,25 @@
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Logs
+data/
+*.log
+*.sqlite
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Large Files
+models/
+*.onnx
+*.pkl.bak
